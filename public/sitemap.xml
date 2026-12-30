@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://main.YOUR_AMPLIFY_APP_ID.amplifyapp.com/</loc><priority>1.0</priority></url>
+  <url><loc>https://main.YOUR_AMPLIFY_APP_ID.amplifyapp.com/image-to-pdf</loc><priority>0.9</priority></url>
+  <url><loc>https://main.YOUR_AMPLIFY_APP_ID.amplifyapp.com/jpg-to-pdf</loc><priority>0.9</priority></url>
+  <url><loc>https://main.YOUR_AMPLIFY_APP_ID.amplifyapp.com/png-to-pdf</loc><priority>0.9</priority></url>
+  <url><loc>https://main.YOUR_AMPLIFY_APP_ID.amplifyapp.com/document-maker</loc><priority>0.8</priority></url>
+  <url><loc>https://main.YOUR_AMPLIFY_APP_ID.amplifyapp.com/compress-image</loc><priority>0.8</priority></url>
+  <url><loc>https://main.YOUR_AMPLIFY_APP_ID.amplifyapp.com/merge-pdf</loc><priority>0.8</priority></url>
+  <url><loc>https://main.YOUR_AMPLIFY_APP_ID.amplifyapp.com/split-pdf</loc><priority>0.8</priority></url>
+  <url><loc>https://main.YOUR_AMPLIFY_APP_ID.amplifyapp.com/compress-pdf</loc><priority>0.8</priority></url>
+  <url><loc>https://main.YOUR_AMPLIFY_APP_ID.amplifyapp.com/pdf-to-image</loc><priority>0.8</priority></url>
+  <url><loc>https://main.YOUR_AMPLIFY_APP_ID.amplifyapp.com/rotate-pdf</loc><priority>0.7</priority></url>
+  <url><loc>https://main.YOUR_AMPLIFY_APP_ID.amplifyapp.com/protect-pdf</loc><priority>0.7</priority></url>
+  <url><loc>https://main.YOUR_AMPLIFY_APP_ID.amplifyapp.com/unlock-pdf</loc><priority>0.7</priority></url>
+  <url><loc>https://main.YOUR_AMPLIFY_APP_ID.amplifyapp.com/about</loc><priority>0.5</priority></url>
+  <url><loc>https://main.YOUR_AMPLIFY_APP_ID.amplifyapp.com/privacy-policy</loc><priority>0.5</priority></url>
+  <url><loc>https://main.YOUR_AMPLIFY_APP_ID.amplifyapp.com/contact</loc><priority>0.5</priority></url>
+</urlset>

@@ -1,0 +1,36 @@
+import { useEffect } from 'react';
+
+export default function SEO({ title, description, canonicalPath = '/' }) {
+  useEffect(() => {
+    const fullTitle = title
+      ? `${title} | Photo2PDF`
+      : 'Photo2PDF — Free Online Photo to PDF Converter & PDF Toolkit';
+    document.title = fullTitle;
+
+    if (description) {
+      let meta = document.querySelector('meta[name="description"]');
+      if (!meta) {
+        meta = document.createElement('meta');
+        meta.setAttribute('name', 'description');
+        document.head.appendChild(meta);
+      }
+      meta.setAttribute('content', description);
+
+      let ogDesc = document.querySelector('meta[property="og:description"]');
+      if (ogDesc) ogDesc.setAttribute('content', description);
+    }
+
+    let ogTitle = document.querySelector('meta[property="og:title"]');
+    if (ogTitle) ogTitle.setAttribute('content', fullTitle);
+
+    let canonical = document.querySelector('link[rel="canonical"]');
+    if (!canonical) {
+      canonical = document.createElement('link');
+      canonical.setAttribute('rel', 'canonical');
+      document.head.appendChild(canonical);
+    }
+    canonical.setAttribute('href', `${window.location.origin}${canonicalPath}`);
+  }, [title, description, canonicalPath]);
+
+  return null;
+}
